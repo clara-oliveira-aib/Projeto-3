@@ -1,0 +1,120 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: radial-gradient(circle at top, #1e293b, #090d16);
+    color: #f8fafc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.cartao {
+    background-color: #131c31;
+    border: 1px solid #2a3958;
+    padding: 32px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    max-width: 480px;
+    width: 100%;
+    text-align: center;
+}
+
+.etiqueta {
+    display: inline-block;
+    background: linear-gradient(90deg, #38bdf8, #818cf8);
+    color: #090d16;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 5px 14px;
+    border-radius: 20px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+h1 {
+    margin-top: 14px;
+    font-size: 26px;
+    color: #ffffff;
+}
+
+.subtitulo {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-top: 4px;
+    margin-bottom: 24px;
+}
+
+.bloco {
+    background-color: #0b1120;
+    border: 1px solid #1e293b;
+    border-left: 4px solid #64748b;
+    padding: 14px 16px;
+    border-radius: 10px;
+    text-align: left;
+    margin-bottom: 12px;
+}
+
+.bloco.destaque {
+    border-left-color: #38bdf8;
+    background-color: #0f192e;
+}
+
+.titulo-bloco {
+    display: block;
+    font-size: 12px;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    margin-bottom: 6px;
+}
+
+.bloco.destaque .titulo-bloco {
+    color: #38bdf8;
+    font-weight: 600;
+}
+
+.valor {
+    font-size: 15px;
+    color: #f1f5f9;
+    line-height: 1.4;
+}
+
+.rodape {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1e293b;
+    padding: 12px 18px;
+    border-radius: 10px;
+    margin-top: 18px;
+    font-size: 14px;
+}
+
+code {
+    background-color: #0b1120;
+    color: #38bdf8;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+.badge {
+    background-color: #38bdf8;
+    color: #090d16;
+    font-size: 16px;
+    padding: 2px 12px;
+    border-radius: 12px;
+}
+
+.dica {
+    margin-top: 18px;
+    font-size: 12px;
+    color: #64748b;
+}
