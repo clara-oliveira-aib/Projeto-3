@@ -1,4 +1,4 @@
-// 1. Criação do Array com 4 jogos ([])
+//1. Criação do Array com 4 jogos ([])
 let jogos = ["Minecraft", "FIFA", "GTA V", "Valorant"];
 console.log("Lista inicial:", jogos);
 document.getElementById("lista-inicial").textContent = jogos.join(" • ");
